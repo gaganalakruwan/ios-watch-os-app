@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode user data
+xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+
+# Xcode derived data and build output
+DerivedData/
+build/
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# CocoaPods (not used here, but just in case)
+Pods/
+
+# JetBrains IDE (AppCode / Xcode plugin)
+.idea/
+*.iml
